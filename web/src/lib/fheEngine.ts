@@ -56,6 +56,13 @@ export const BSC_TESTNET_CONFIG = {
   rpcUrl: "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
   explorerUrl: "https://testnet.bscscan.com",
   nativeCurrency: { name: "tBNB", symbol: "tBNB", decimals: 18 },
+  veilBook: {
+    address: "0x94d480c839DFBd4c705f8CD149E83576186A2e60",
+    deployTx: "0x0b36ca304e81a4681c672eae43fc0f9b78bf63a955b195c42c18992504bc1e7c",
+    deployBlock: 149989301,
+    sourcifyUrl:
+      "https://repo.sourcify.dev/contracts/full_match/97/0x94d480c839DFBd4c705f8CD149E83576186A2e60/",
+  },
   zamaProtocol: {
     solidityPackage: "@fhevm/solidity@0.14.9 (ZamaBscConfig)",
     aclAddress: "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",

@@ -20,3 +20,4 @@ fhevmTemp/
 qa/
 .DS_Store
 *.log
+faucet-probe/

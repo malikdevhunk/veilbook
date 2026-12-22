@@ -52,8 +52,11 @@ Institutional treasuries, market makers, and RWA desks moving block liquidity on
   5. Selective auditor view-key ACL on settled fill (open bids stay sealed)
   6. Encrypted order cancellation without decrypting price or size
 - **BSC Testnet (Chain ID 97) Deployment Status**:
+  - **`VeilBookDarkPool` deployed & live**: [`0x94d480c839DFBd4c705f8CD149E83576186A2e60`](https://testnet.bscscan.com/address/0x94d480c839DFBd4c705f8CD149E83576186A2e60)
+  - Deployment tx: [`0x0b36ca304e81a4681c672eae43fc0f9b78bf63a955b195c42c18992504bc1e7c`](https://testnet.bscscan.com/tx/0x0b36ca304e81a4681c672eae43fc0f9b78bf63a955b195c42c18992504bc1e7c) (block `149,989,301`, 1,687,475 gas @ 0.1 gwei)
+  - Source verification: **Sourcify exact match** (creation + runtime bytecode) — [Sourcify record](https://repo.sourcify.dev/97/0x94d480c839DFBd4c705f8CD149E83576186A2e60)
+  - Deployer: `0x98428B9B5077fA77102524fc33dD2768E91161ca` · deployment record: `deployments/bscTestnet.json`
   - Contract compiles cleanly for `bscTestnet` (`evmVersion: "cancun"`, `viaIR: true`) with 1-command deploy script `npm run deploy:bscTestnet`.
-  - Ready deployer address awaiting `0.05 tBNB` faucet top-up: `0x98428B9B5077fA77102524fc33dD2768E91161ca`.
 - **Frontend**: React 19 + TypeScript + Tailwind CSS v4 Swiss-institutional terminal deployed live on Cloudflare Pages at [https://veilbook.pages.dev](https://veilbook.pages.dev).
 - **Credit**: Designed, developed & built by [Saddam Malik](https://saddammalik.com).
 

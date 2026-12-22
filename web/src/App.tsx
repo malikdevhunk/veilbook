@@ -854,7 +854,55 @@ export default function App() {
               <code>@fhevm/solidity@0.14.9</code>, automatically binding to Zama&apos;s official BSC
               Testnet host contracts:
             </p>
-            <dl className="mt-4 space-y-2.5 font-mono text-xs">
+            <div className="mt-4 rounded-xl border border-accent/30 bg-accent-soft/60 p-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-1.5 text-xs font-semibold text-accent">
+                  <CheckCircle2 className="h-3.5 w-3.5" />
+                  VeilBookDarkPool · Deployed on BSC Testnet
+                </div>
+                <span className="rounded-full border border-accent/25 bg-surface px-2 py-0.5 font-mono text-[10px] font-medium text-accent">
+                  Sourcify exact match
+                </span>
+              </div>
+              <a
+                href={`${BSC_TESTNET_CONFIG.explorerUrl}/address/${BSC_TESTNET_CONFIG.veilBook.address}`}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-2 block break-all font-mono text-sm font-semibold text-ink hover:text-accent"
+              >
+                {BSC_TESTNET_CONFIG.veilBook.address}
+              </a>
+              <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[11px] font-medium">
+                <a
+                  href={`${BSC_TESTNET_CONFIG.explorerUrl}/address/${BSC_TESTNET_CONFIG.veilBook.address}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-accent hover:underline"
+                >
+                  View contract on BscScan
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+                <a
+                  href={`${BSC_TESTNET_CONFIG.explorerUrl}/tx/${BSC_TESTNET_CONFIG.veilBook.deployTx}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-accent hover:underline"
+                >
+                  Deployment tx · block {BSC_TESTNET_CONFIG.veilBook.deployBlock.toLocaleString("en-US")}
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+                <a
+                  href={BSC_TESTNET_CONFIG.veilBook.sourcifyUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-accent hover:underline"
+                >
+                  Verified source on Sourcify
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+              </div>
+            </div>
+            <dl className="mt-3 space-y-2.5 font-mono text-xs">
               {[
                 { label: "Zama ACL (BSC Testnet 97)", addr: BSC_TESTNET_CONFIG.zamaProtocol.aclAddress },
                 { label: "Zama Coprocessor / FHEVMExecutor", addr: BSC_TESTNET_CONFIG.zamaProtocol.coprocessorAddress },

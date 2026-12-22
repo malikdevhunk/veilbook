@@ -1,0 +1,11 @@
+{
+  "network": "bscTestnet",
+  "chainId": 97,
+  "contract": "VeilBookDarkPool",
+  "address": "0x94d480c839DFBd4c705f8CD149E83576186A2e60",
+  "txHash": "0x0b36ca304e81a4681c672eae43fc0f9b78bf63a955b195c42c18992504bc1e7c",
+  "blockNumber": 149989301,
+  "gasUsed": "1687475",
+  "gasPriceWei": "100000000",
+  "deployer": "0x98428B9B5077fA77102524fc33dD2768E91161ca"
+}
