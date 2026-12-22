@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build & Hardhat artifacts
+dist/
+cache/
+artifacts/
+typechain-types/
+fhevmTemp/
+*.tsbuildinfo
+
+# Local QA screenshots & OS files
+qa/
+.DS_Store
+*.log

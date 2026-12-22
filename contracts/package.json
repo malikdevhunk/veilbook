@@ -1,0 +1,33 @@
+{
+  "name": "veilbook-contracts",
+  "version": "1.0.0",
+  "description": "VeilBook — Branchless Confidential OTC & Dark-Pool Settlement Engine on BNB Chain (Zama FHEVM)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:bscTestnet": "hardhat run scripts/deploy.ts --network bscTestnet"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "^0.13.0-1",
+    "@fhevm/mock-utils": "^0.4.2",
+    "@fhevm/sdk": "^0.13.9",
+    "@fhevm/solidity": "^0.14.9",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.8",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.10.0",
+    "@zama-fhe/relayer-sdk": "^0.4.5",
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.7",
+    "encrypted-types": "^0.0.4",
+    "ethers": "^6.13.5",
+    "hardhat": "^2.22.18",
+    "mocha": "^10.8.2",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.3.2",
+    "typescript": "^5.7.3"
+  }
+}
